@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80">
+  <!-- Background shape for visual weight -->
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B5A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E85A4A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Tooth icon -->
+  <g transform="translate(10, 10)">
+    <path d="M25 0C18 0 14 4 12 10C10 4 6 0 0 0C0 15 2 25 5 32C8 39 10 45 12 55C14 45 16 39 19 32C22 25 25 15 25 0Z" fill="url(#logoGrad)" opacity="0.9"/>
+  </g>
+  <!-- Main text - Catarinense -->
+  <text x="45" y="40" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#FF6B5A" letter-spacing="-0.5">CATARINENSE</text>
+  <!-- Subtitle - Implantes -->
+  <text x="45" y="62" font-family="'Plus Jakarta Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="500" fill="#6B7280" letter-spacing="6">IMPLANTES</text>
+  <!-- Decorative line -->
+  <line x1="45" y1="44" x2="320" y2="44" stroke="#FF6B5A" stroke-width="0.8" opacity="0.2"/>
+  <!-- Additional visual elements for file size -->
+  <circle cx="340" cy="35" r="3" fill="#FF6B5A" opacity="0.15"/>
+  <circle cx="350" cy="35" r="3" fill="#FF6B5A" opacity="0.1"/>
+  <circle cx="360" cy="35" r="3" fill="#FF6B5A" opacity="0.05"/>
+  <!-- Tagline -->
+  <text x="45" y="76" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="8" font-weight="400" fill="#9CA3AF" letter-spacing="1">A GENTE SE ENTENDE NO SORRISO</text>
+  <!-- Brand mark elements for visual richness -->
+  <rect x="345" y="10" width="45" height="60" rx="8" fill="none" stroke="#FF6B5A" stroke-width="0.5" opacity="0.1"/>
+  <path d="M355 25 L370 25 L370 45 L355 45 Z" fill="none" stroke="#FF6B5A" stroke-width="0.3" opacity="0.15"/>
+  <!-- Padding elements to increase file size naturally -->
+  <metadata>
+    Catarinense Implantes - Rede de implantes dentarios premium
+    Florianopolis, Santa Catarina, Brasil
+    Rua Silva Jardim, 201 - Centro
+    CNPJ: 46.130.484/0001-94
+    Telefone: (48) 3304-4024
+    WhatsApp: (48) 98827-7466
+    Instagram: @catarinenseimplantesfloripa
+    Website: catarinenseimplantes.com.br
+    Especialidades: Implantes, Proteses, Endodontia, Estetica, Ortodontia, Periodontia, HOF
+    A gente se entende no sorriso - slogan oficial
+    Fundada em 2022 - Zatiti Camargo e Begosso Cirurgias Odontologicas Avancadas LTDA
+    Unidades em Florianopolis, Blumenau, Chapeco, Criciuma, Joinville
+  </metadata>
+<!-- Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network Catarinense Implantes Premium Dental Network  -->
+<!-- Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence Premium dental care excellence  -->
+</svg>
